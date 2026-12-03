@@ -2,193 +2,193 @@
   "combined": [
     {
       "team": "BUF",
-      "rating": 1606.2,
+      "rating": 1609.5,
       "rank": 1,
       "rank_change": 0
     },
     {
       "team": "SF",
-      "rating": 1581.8,
+      "rating": 1586.3,
       "rank": 2,
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "team": "DEN",
-      "rating": 1579.3,
+      "rating": 1568.9,
       "rank": 3,
-      "rank_change": -1
+      "rank_change": 0
+    },
+    {
+      "team": "LA",
+      "rating": 1567.3,
+      "rank": 4,
+      "rank_change": 2
     },
     {
       "team": "DET",
-      "rating": 1570.7,
-      "rank": 4,
-      "rank_change": 1
-    },
-    {
-      "team": "SEA",
-      "rating": 1567.7,
+      "rating": 1563.6,
       "rank": 5,
       "rank_change": -1
     },
     {
-      "team": "LA",
-      "rating": 1559.0,
+      "team": "SEA",
+      "rating": 1563.5,
       "rank": 6,
-      "rank_change": 2
-    },
-    {
-      "team": "JAX",
-      "rating": 1554.2,
-      "rank": 7,
-      "rank_change": 0
-    },
-    {
-      "team": "MIN",
-      "rating": 1553.7,
-      "rank": 8,
-      "rank_change": -2
+      "rank_change": -1
     },
     {
       "team": "CHI",
-      "rating": 1553.4,
-      "rank": 9,
+      "rating": 1560.7,
+      "rank": 7,
+      "rank_change": 2
+    },
+    {
+      "team": "MIN",
+      "rating": 1560.2,
+      "rank": 8,
       "rank_change": 0
     },
     {
+      "team": "JAX",
+      "rating": 1558.6,
+      "rank": 9,
+      "rank_change": -2
+    },
+    {
       "team": "KC",
-      "rating": 1553.4,
+      "rating": 1549.9,
       "rank": 10,
       "rank_change": 0
     },
     {
-      "team": "CIN",
-      "rating": 1535.7,
-      "rank": 11,
-      "rank_change": 0
-    },
-    {
-      "team": "GB",
-      "rating": 1532.5,
-      "rank": 12,
-      "rank_change": 1
-    },
-    {
       "team": "PIT",
-      "rating": 1531.4,
-      "rank": 13,
+      "rating": 1542.0,
+      "rank": 11,
+      "rank_change": 2
+    },
+    {
+      "team": "CIN",
+      "rating": 1541.1,
+      "rank": 12,
       "rank_change": -1
     },
     {
-      "team": "HOU",
-      "rating": 1519.7,
-      "rank": 14,
-      "rank_change": 1
+      "team": "NE",
+      "rating": 1527.1,
+      "rank": 13,
+      "rank_change": 2
     },
     {
-      "team": "NE",
-      "rating": 1518.0,
+      "team": "GB",
+      "rating": 1524.3,
+      "rank": 14,
+      "rank_change": -2
+    },
+    {
+      "team": "HOU",
+      "rating": 1523.8,
       "rank": 15,
       "rank_change": -1
     },
     {
-      "team": "BAL",
-      "rating": 1497.4,
+      "team": "PHI",
+      "rating": 1498.9,
       "rank": 16,
-      "rank_change": 0
+      "rank_change": 1
     },
     {
-      "team": "PHI",
-      "rating": 1492.7,
+      "team": "BAL",
+      "rating": 1493.1,
       "rank": 17,
+      "rank_change": -1
+    },
+    {
+      "team": "CAR",
+      "rating": 1482.9,
+      "rank": 18,
+      "rank_change": 4
+    },
+    {
+      "team": "WAS",
+      "rating": 1480.0,
+      "rank": 19,
+      "rank_change": 2
+    },
+    {
+      "team": "NYG",
+      "rating": 1478.8,
+      "rank": 20,
       "rank_change": 0
     },
     {
       "team": "DAL",
-      "rating": 1481.1,
-      "rank": 18,
-      "rank_change": 1
+      "rating": 1474.6,
+      "rank": 21,
+      "rank_change": -3
     },
     {
       "team": "TB",
-      "rating": 1478.6,
-      "rank": 19,
-      "rank_change": -1
-    },
-    {
-      "team": "NYG",
-      "rating": 1472.9,
-      "rank": 20,
-      "rank_change": 1
-    },
-    {
-      "team": "WAS",
-      "rating": 1471.7,
-      "rank": 21,
-      "rank_change": 2
-    },
-    {
-      "team": "CAR",
-      "rating": 1471.7,
+      "rating": 1467.2,
       "rank": 22,
-      "rank_change": -2
+      "rank_change": -3
     },
     {
       "team": "CLE",
-      "rating": 1464.5,
+      "rating": 1456.9,
       "rank": 23,
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "team": "ATL",
-      "rating": 1457.2,
+      "rating": 1450.8,
       "rank": 24,
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "team": "LAC",
-      "rating": 1456.0,
+      "rating": 1446.9,
       "rank": 25,
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "team": "IND",
-      "rating": 1445.3,
+      "rating": 1439.3,
       "rank": 26,
       "rank_change": 0
     },
     {
       "team": "NO",
-      "rating": 1438.5,
+      "rating": 1433.0,
       "rank": 27,
       "rank_change": 0
     },
     {
-      "team": "MIA",
-      "rating": 1429.4,
-      "rank": 28,
-      "rank_change": 0
-    },
-    {
       "team": "LV",
-      "rating": 1425.0,
-      "rank": 29,
-      "rank_change": 0
-    },
-    {
-      "team": "ARI",
-      "rating": 1415.2,
-      "rank": 30,
-      "rank_change": 0
+      "rating": 1432.9,
+      "rank": 28,
+      "rank_change": 1
     },
     {
       "team": "NYJ",
-      "rating": 1409.9,
+      "rating": 1421.3,
+      "rank": 29,
+      "rank_change": 2
+    },
+    {
+      "team": "MIA",
+      "rating": 1417.8,
+      "rank": 30,
+      "rank_change": -2
+    },
+    {
+      "team": "ARI",
+      "rating": 1406.9,
       "rank": 31,
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "team": "TEN",
-      "rating": 1376.2,
+      "rating": 1371.6,
       "rank": 32,
       "rank_change": 0
     }
@@ -196,193 +196,193 @@
   "classic": [
     {
       "team": "BUF",
-      "rating": 1619.7,
+      "rating": 1627.0,
       "rank": 1,
       "rank_change": 0
     },
     {
-      "team": "DEN",
-      "rating": 1605.8,
+      "team": "SF",
+      "rating": 1602.2,
       "rank": 2,
       "rank_change": 0
     },
     {
-      "team": "SF",
-      "rating": 1593.8,
+      "team": "DEN",
+      "rating": 1594.6,
       "rank": 3,
       "rank_change": 0
     },
     {
       "team": "DET",
-      "rating": 1586.3,
+      "rating": 1574.7,
       "rank": 4,
       "rank_change": 0
     },
     {
-      "team": "SEA",
-      "rating": 1569.2,
+      "team": "CHI",
+      "rating": 1572.3,
       "rank": 5,
       "rank_change": 0
     },
     {
       "team": "MIN",
-      "rating": 1565.2,
+      "rating": 1571.3,
       "rank": 6,
       "rank_change": 0
     },
     {
-      "team": "CHI",
-      "rating": 1560.7,
+      "team": "SEA",
+      "rating": 1560.8,
       "rank": 7,
       "rank_change": 0
     },
     {
-      "team": "KC",
-      "rating": 1552.7,
+      "team": "LA",
+      "rating": 1560.2,
       "rank": 8,
       "rank_change": 0
     },
     {
       "team": "JAX",
-      "rating": 1552.5,
+      "rating": 1556.8,
       "rank": 9,
       "rank_change": 0
     },
     {
-      "team": "LA",
-      "rating": 1551.5,
+      "team": "PIT",
+      "rating": 1546.6,
       "rank": 10,
       "rank_change": 0
     },
     {
-      "team": "GB",
-      "rating": 1536.5,
+      "team": "KC",
+      "rating": 1545.4,
       "rank": 11,
       "rank_change": 0
     },
     {
-      "team": "PIT",
-      "rating": 1535.4,
+      "team": "NE",
+      "rating": 1533.8,
       "rank": 12,
       "rank_change": 0
     },
     {
-      "team": "NE",
-      "rating": 1525.0,
+      "team": "CIN",
+      "rating": 1528.6,
       "rank": 13,
       "rank_change": 0
     },
     {
-      "team": "CIN",
-      "rating": 1522.1,
+      "team": "GB",
+      "rating": 1527.8,
       "rank": 14,
       "rank_change": 0
     },
     {
       "team": "HOU",
-      "rating": 1515.6,
+      "rating": 1523.8,
       "rank": 15,
       "rank_change": 0
     },
     {
       "team": "PHI",
-      "rating": 1502.5,
+      "rating": 1512.7,
       "rank": 16,
       "rank_change": 0
     },
     {
-      "team": "BAL",
-      "rating": 1483.0,
+      "team": "WAS",
+      "rating": 1485.7,
       "rank": 17,
       "rank_change": 0
     },
     {
-      "team": "DAL",
-      "rating": 1479.2,
+      "team": "CAR",
+      "rating": 1485.4,
       "rank": 18,
       "rank_change": 0
     },
     {
-      "team": "WAS",
-      "rating": 1476.7,
+      "team": "NYG",
+      "rating": 1477.0,
       "rank": 19,
       "rank_change": 0
     },
     {
-      "team": "CLE",
-      "rating": 1475.5,
+      "team": "BAL",
+      "rating": 1474.8,
       "rank": 20,
       "rank_change": 0
     },
     {
-      "team": "CAR",
-      "rating": 1474.8,
+      "team": "DAL",
+      "rating": 1469.1,
       "rank": 21,
       "rank_change": 0
     },
     {
-      "team": "NYG",
-      "rating": 1466.8,
+      "team": "CLE",
+      "rating": 1463.0,
       "rank": 22,
       "rank_change": 0
     },
     {
       "team": "TB",
-      "rating": 1464.1,
+      "rating": 1453.5,
       "rank": 23,
       "rank_change": 0
     },
     {
-      "team": "LAC",
-      "rating": 1455.8,
+      "team": "ATL",
+      "rating": 1447.6,
       "rank": 24,
       "rank_change": 0
     },
     {
-      "team": "ATL",
-      "rating": 1453.7,
+      "team": "LAC",
+      "rating": 1447.0,
       "rank": 25,
       "rank_change": 0
     },
     {
       "team": "IND",
-      "rating": 1441.5,
+      "rating": 1431.3,
       "rank": 26,
       "rank_change": 0
     },
     {
-      "team": "NO",
-      "rating": 1429.2,
+      "team": "LV",
+      "rating": 1427.8,
       "rank": 27,
       "rank_change": 0
     },
     {
-      "team": "MIA",
-      "rating": 1421.3,
+      "team": "NO",
+      "rating": 1422.6,
       "rank": 28,
       "rank_change": 0
     },
     {
-      "team": "LV",
-      "rating": 1415.2,
+      "team": "NYJ",
+      "rating": 1410.6,
       "rank": 29,
       "rank_change": 0
     },
     {
-      "team": "ARI",
-      "rating": 1410.1,
+      "team": "MIA",
+      "rating": 1409.8,
       "rank": 30,
       "rank_change": 0
     },
     {
-      "team": "NYJ",
-      "rating": 1399.2,
+      "team": "ARI",
+      "rating": 1401.1,
       "rank": 31,
       "rank_change": 0
     },
     {
       "team": "TEN",
-      "rating": 1359.2,
+      "rating": 1354.9,
       "rank": 32,
       "rank_change": 0
     }
@@ -390,388 +390,388 @@
   "geloac": [
     {
       "team": "BUF",
-      "rating": 1592.6,
+      "rating": 1591.9,
       "rank": 1,
       "rank_change": 0
     },
     {
-      "team": "SF",
-      "rating": 1569.9,
+      "team": "LA",
+      "rating": 1574.4,
       "rank": 2,
       "rank_change": 0
     },
     {
-      "team": "LA",
-      "rating": 1566.6,
+      "team": "SF",
+      "rating": 1570.4,
       "rank": 3,
       "rank_change": 0
     },
     {
       "team": "SEA",
-      "rating": 1566.3,
+      "rating": 1566.2,
       "rank": 4,
       "rank_change": 0
     },
     {
       "team": "JAX",
-      "rating": 1556.0,
+      "rating": 1560.4,
       "rank": 5,
       "rank_change": 0
     },
     {
-      "team": "DET",
-      "rating": 1555.1,
+      "team": "KC",
+      "rating": 1554.5,
       "rank": 6,
       "rank_change": 0
     },
     {
-      "team": "KC",
-      "rating": 1554.1,
+      "team": "CIN",
+      "rating": 1553.6,
       "rank": 7,
       "rank_change": 0
     },
     {
-      "team": "DEN",
-      "rating": 1552.8,
+      "team": "DET",
+      "rating": 1552.5,
       "rank": 8,
       "rank_change": 0
     },
     {
-      "team": "CIN",
-      "rating": 1549.3,
+      "team": "CHI",
+      "rating": 1549.1,
       "rank": 9,
       "rank_change": 0
     },
     {
-      "team": "CHI",
-      "rating": 1546.1,
+      "team": "MIN",
+      "rating": 1549.1,
       "rank": 10,
       "rank_change": 0
     },
     {
-      "team": "MIN",
-      "rating": 1542.1,
+      "team": "DEN",
+      "rating": 1543.2,
       "rank": 11,
       "rank_change": 0
     },
     {
-      "team": "GB",
-      "rating": 1528.4,
+      "team": "PIT",
+      "rating": 1537.5,
       "rank": 12,
       "rank_change": 0
     },
     {
-      "team": "PIT",
-      "rating": 1527.3,
+      "team": "HOU",
+      "rating": 1523.7,
       "rank": 13,
       "rank_change": 0
     },
     {
-      "team": "HOU",
-      "rating": 1523.8,
+      "team": "GB",
+      "rating": 1520.8,
       "rank": 14,
       "rank_change": 0
     },
     {
-      "team": "BAL",
-      "rating": 1511.7,
+      "team": "NE",
+      "rating": 1520.3,
       "rank": 15,
       "rank_change": 0
     },
     {
-      "team": "NE",
-      "rating": 1511.0,
+      "team": "BAL",
+      "rating": 1511.4,
       "rank": 16,
       "rank_change": 0
     },
     {
-      "team": "TB",
-      "rating": 1493.1,
+      "team": "PHI",
+      "rating": 1485.1,
       "rank": 17,
       "rank_change": 0
     },
     {
-      "team": "DAL",
-      "rating": 1482.9,
+      "team": "TB",
+      "rating": 1480.9,
       "rank": 18,
       "rank_change": 0
     },
     {
-      "team": "PHI",
-      "rating": 1482.9,
+      "team": "NYG",
+      "rating": 1480.6,
       "rank": 19,
       "rank_change": 0
     },
     {
-      "team": "NYG",
-      "rating": 1479.0,
+      "team": "CAR",
+      "rating": 1480.5,
       "rank": 20,
       "rank_change": 0
     },
     {
-      "team": "CAR",
-      "rating": 1468.5,
+      "team": "DAL",
+      "rating": 1480.0,
       "rank": 21,
       "rank_change": 0
     },
     {
       "team": "WAS",
-      "rating": 1466.7,
+      "rating": 1474.4,
       "rank": 22,
       "rank_change": 0
     },
     {
       "team": "ATL",
-      "rating": 1460.8,
+      "rating": 1454.1,
       "rank": 23,
       "rank_change": 0
     },
     {
-      "team": "LAC",
-      "rating": 1456.2,
+      "team": "CLE",
+      "rating": 1450.9,
       "rank": 24,
       "rank_change": 0
     },
     {
-      "team": "CLE",
-      "rating": 1453.6,
+      "team": "IND",
+      "rating": 1447.3,
       "rank": 25,
       "rank_change": 0
     },
     {
-      "team": "IND",
-      "rating": 1449.0,
+      "team": "LAC",
+      "rating": 1446.8,
       "rank": 26,
       "rank_change": 0
     },
     {
       "team": "NO",
-      "rating": 1447.9,
+      "rating": 1443.5,
       "rank": 27,
       "rank_change": 0
     },
     {
-      "team": "MIA",
-      "rating": 1437.6,
+      "team": "LV",
+      "rating": 1438.0,
       "rank": 28,
       "rank_change": 0
     },
     {
-      "team": "LV",
-      "rating": 1434.8,
+      "team": "NYJ",
+      "rating": 1432.0,
       "rank": 29,
       "rank_change": 0
     },
     {
-      "team": "NYJ",
-      "rating": 1420.6,
+      "team": "MIA",
+      "rating": 1425.9,
       "rank": 30,
       "rank_change": 0
     },
     {
       "team": "ARI",
-      "rating": 1420.2,
+      "rating": 1412.6,
       "rank": 31,
       "rank_change": 0
     },
     {
       "team": "TEN",
-      "rating": 1393.1,
+      "rating": 1388.2,
       "rank": 32,
       "rank_change": 0
     }
   ],
-  "updated_at": "2026-11-26T03:15:49.544400+00:00",
+  "updated_at": "2026-12-03T20:46:41.458211+00:00",
   "mlelo": [
     {
       "team": "BUF",
-      "rating": 1662.2,
+      "rating": 1668.6,
       "rank": 1,
       "rank_change": 0
     },
     {
-      "team": "DET",
-      "rating": 1626.9,
-      "rank": 2,
-      "rank_change": 0
-    },
-    {
-      "team": "DEN",
-      "rating": 1622.4,
-      "rank": 3,
-      "rank_change": 0
-    },
-    {
       "team": "SF",
-      "rating": 1607.5,
-      "rank": 4,
-      "rank_change": 1
+      "rating": 1616.3,
+      "rank": 2,
+      "rank_change": 2
     },
     {
-      "team": "MIN",
-      "rating": 1602.2,
-      "rank": 5,
+      "team": "DET",
+      "rating": 1614.1,
+      "rank": 3,
       "rank_change": -1
     },
     {
-      "team": "KC",
-      "rating": 1589.9,
-      "rank": 6,
-      "rank_change": 1
+      "team": "DEN",
+      "rating": 1611.4,
+      "rank": 4,
+      "rank_change": -1
     },
     {
-      "team": "SEA",
-      "rating": 1589.4,
+      "team": "MIN",
+      "rating": 1608.3,
+      "rank": 5,
+      "rank_change": 0
+    },
+    {
+      "team": "PHI",
+      "rating": 1591.0,
+      "rank": 6,
+      "rank_change": 2
+    },
+    {
+      "team": "KC",
+      "rating": 1582.9,
       "rank": 7,
       "rank_change": -1
     },
     {
-      "team": "PHI",
-      "rating": 1579.9,
+      "team": "PIT",
+      "rating": 1582.2,
       "rank": 8,
       "rank_change": 1
     },
     {
-      "team": "PIT",
-      "rating": 1571.8,
+      "team": "SEA",
+      "rating": 1580.0,
       "rank": 9,
-      "rank_change": -1
+      "rank_change": -2
     },
     {
       "team": "LA",
-      "rating": 1557.1,
+      "rating": 1564.4,
       "rank": 10,
       "rank_change": 0
     },
     {
       "team": "GB",
-      "rating": 1548.4,
+      "rating": 1541.1,
       "rank": 11,
       "rank_change": 0
     },
     {
       "team": "CIN",
-      "rating": 1535.9,
+      "rating": 1540.6,
       "rank": 12,
       "rank_change": 0
     },
     {
-      "team": "JAX",
-      "rating": 1525.8,
-      "rank": 13,
-      "rank_change": 0
-    },
-    {
       "team": "CHI",
-      "rating": 1522.6,
-      "rank": 14,
+      "rating": 1535.9,
+      "rank": 13,
       "rank_change": 1
     },
     {
-      "team": "BAL",
-      "rating": 1517.6,
-      "rank": 15,
+      "team": "JAX",
+      "rating": 1528.6,
+      "rank": 14,
       "rank_change": -1
     },
     {
       "team": "HOU",
-      "rating": 1513.0,
-      "rank": 16,
-      "rank_change": 0
+      "rating": 1519.0,
+      "rank": 15,
+      "rank_change": 1
     },
     {
-      "team": "DAL",
-      "rating": 1494.9,
+      "team": "BAL",
+      "rating": 1512.7,
+      "rank": 16,
+      "rank_change": -1
+    },
+    {
+      "team": "NE",
+      "rating": 1501.1,
       "rank": 17,
       "rank_change": 1
     },
     {
-      "team": "NE",
-      "rating": 1492.4,
-      "rank": 18,
-      "rank_change": -1
-    },
-    {
       "team": "WAS",
-      "rating": 1481.0,
-      "rank": 19,
+      "rating": 1487.1,
+      "rank": 18,
       "rank_change": 1
     },
     {
+      "team": "DAL",
+      "rating": 1483.3,
+      "rank": 19,
+      "rank_change": -2
+    },
+    {
       "team": "LAC",
-      "rating": 1474.4,
+      "rating": 1465.8,
       "rank": 20,
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "team": "CLE",
-      "rating": 1468.2,
+      "rating": 1452.7,
       "rank": 21,
       "rank_change": 0
     },
     {
-      "team": "TB",
-      "rating": 1458.0,
+      "team": "CAR",
+      "rating": 1448.5,
       "rank": 22,
-      "rank_change": 0
+      "rank_change": 3
     },
     {
-      "team": "IND",
-      "rating": 1439.6,
+      "team": "TB",
+      "rating": 1444.8,
       "rank": 23,
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "team": "ATL",
-      "rating": 1438.8,
+      "rating": 1432.6,
       "rank": 24,
       "rank_change": 0
     },
     {
-      "team": "CAR",
-      "rating": 1434.8,
+      "team": "IND",
+      "rating": 1429.1,
       "rank": 25,
-      "rank_change": 0
-    },
-    {
-      "team": "MIA",
-      "rating": 1417.8,
-      "rank": 26,
-      "rank_change": 0
+      "rank_change": -2
     },
     {
       "team": "NYG",
-      "rating": 1416.2,
-      "rank": 27,
-      "rank_change": 0
+      "rating": 1426.0,
+      "rank": 26,
+      "rank_change": 1
     },
     {
-      "team": "NO",
-      "rating": 1391.2,
-      "rank": 28,
-      "rank_change": 0
+      "team": "MIA",
+      "rating": 1406.0,
+      "rank": 27,
+      "rank_change": -1
     },
     {
       "team": "LV",
-      "rating": 1376.8,
-      "rank": 29,
-      "rank_change": 0
+      "rating": 1391.3,
+      "rank": 28,
+      "rank_change": 1
     },
     {
-      "team": "ARI",
-      "rating": 1367.7,
-      "rank": 30,
-      "rank_change": 0
+      "team": "NO",
+      "rating": 1387.0,
+      "rank": 29,
+      "rank_change": -1
     },
     {
       "team": "NYJ",
-      "rating": 1367.3,
+      "rating": 1379.8,
+      "rank": 30,
+      "rank_change": 1
+    },
+    {
+      "team": "ARI",
+      "rating": 1361.4,
       "rank": 31,
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "team": "TEN",
-      "rating": 1308.2,
+      "rating": 1306.3,
       "rank": 32,
       "rank_change": 0
     }
