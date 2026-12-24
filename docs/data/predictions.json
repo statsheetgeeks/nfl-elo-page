@@ -1,167 +1,167 @@
 {
   "season": 2026,
-  "week": 15,
-  "generated_at": "2026-12-17T01:39:16.592827+00:00",
+  "week": 16,
+  "generated_at": "2026-12-24T00:58:46.478227+00:00",
   "games": [
     {
-      "event_id": "2026_15_SF_LAC",
-      "date": "2026-12-17",
-      "home_team": "LAC",
-      "away_team": "SF",
-      "home_qb": "Justin Herbert",
-      "away_qb": "Brock Purdy",
-      "predicted_winner": "SF",
-      "predicted_prob": 0.665
-    },
-    {
-      "event_id": "2026_15_SEA_PHI",
-      "date": "2026-12-19",
+      "event_id": "2026_16_HOU_PHI",
+      "date": "2026-12-24",
       "home_team": "PHI",
-      "away_team": "SEA",
-      "home_qb": "Joe Milton III",
-      "away_qb": "Sam Darnold",
-      "predicted_winner": "SEA",
-      "predicted_prob": 0.593
+      "away_team": "HOU",
+      "home_qb": "Tanner McKee",
+      "away_qb": "C.J. Stroud",
+      "predicted_winner": "HOU",
+      "predicted_prob": 0.503
     },
     {
-      "event_id": "2026_15_CHI_BUF",
-      "date": "2026-12-19",
-      "home_team": "BUF",
-      "away_team": "CHI",
-      "home_qb": "Josh Allen",
-      "away_qb": "Caleb Williams",
+      "event_id": "2026_16_GB_CHI",
+      "date": "2026-12-25",
+      "home_team": "CHI",
+      "away_team": "GB",
+      "home_qb": "Caleb Williams",
+      "away_qb": "Jordan Love",
+      "predicted_winner": "CHI",
+      "predicted_prob": 0.592
+    },
+    {
+      "event_id": "2026_16_BUF_DEN",
+      "date": "2026-12-25",
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "home_qb": "Bo Nix",
+      "away_qb": "Josh Allen",
       "predicted_winner": "BUF",
-      "predicted_prob": 0.59
+      "predicted_prob": 0.507
     },
     {
-      "event_id": "2026_15_CIN_CAR",
-      "date": "2026-12-20",
-      "home_team": "CAR",
+      "event_id": "2026_16_LA_SEA",
+      "date": "2026-12-25",
+      "home_team": "SEA",
+      "away_team": "LA",
+      "home_qb": "Sam Darnold",
+      "away_qb": "Matthew Stafford",
+      "predicted_winner": "SEA",
+      "predicted_prob": 0.585
+    },
+    {
+      "event_id": "2026_16_CIN_IND",
+      "date": "2026-12-26",
+      "home_team": "IND",
       "away_team": "CIN",
-      "home_qb": "Bryce Young",
+      "home_qb": "Anthony Richardson Sr.",
       "away_qb": "Joe Burrow",
       "predicted_winner": "CIN",
-      "predicted_prob": 0.533
+      "predicted_prob": 0.581
     },
     {
-      "event_id": "2026_15_MIA_GB",
-      "date": "2026-12-20",
-      "home_team": "GB",
-      "away_team": "MIA",
-      "home_qb": "Jordan Love",
-      "away_qb": "Kyle McCord",
-      "predicted_winner": "GB",
-      "predicted_prob": 0.707
+      "event_id": "2026_16_WAS_MIN",
+      "date": "2026-12-26",
+      "home_team": "MIN",
+      "away_team": "WAS",
+      "home_qb": "Kirk Cousins",
+      "away_qb": "Jayden Daniels",
+      "predicted_winner": "MIN",
+      "predicted_prob": 0.679
     },
     {
-      "event_id": "2026_15_JAX_HOU",
-      "date": "2026-12-20",
-      "home_team": "HOU",
-      "away_team": "JAX",
-      "home_qb": "C.J. Stroud",
-      "away_qb": "Trevor Lawrence",
-      "predicted_winner": "JAX",
-      "predicted_prob": 0.519
+      "event_id": "2026_16_TB_ATL",
+      "date": "2026-12-27",
+      "home_team": "ATL",
+      "away_team": "TB",
+      "home_qb": "Daniel Jones",
+      "away_qb": "Baker Mayfield",
+      "predicted_winner": "ATL",
+      "predicted_prob": 0.508
     },
     {
-      "event_id": "2026_15_CLE_NYG",
-      "date": "2026-12-20",
-      "home_team": "NYG",
+      "event_id": "2026_16_CLE_BAL",
+      "date": "2026-12-27",
+      "home_team": "BAL",
       "away_team": "CLE",
-      "home_qb": "J.J. McCarthy",
+      "home_qb": "Jacoby Brissett",
       "away_qb": "Shedeur Sanders",
-      "predicted_winner": "NYG",
-      "predicted_prob": 0.529
+      "predicted_winner": "BAL",
+      "predicted_prob": 0.572
     },
     {
-      "event_id": "2026_15_BAL_PIT",
-      "date": "2026-12-20",
+      "event_id": "2026_16_LAC_MIA",
+      "date": "2026-12-27",
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "home_qb": "Malik Willis",
+      "away_qb": "Justin Herbert",
+      "predicted_winner": "LAC",
+      "predicted_prob": 0.517
+    },
+    {
+      "event_id": "2026_16_ARI_NO",
+      "date": "2026-12-27",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "home_qb": "Tyler Shough",
+      "away_qb": "Carson Beck",
+      "predicted_winner": "NO",
+      "predicted_prob": 0.581
+    },
+    {
+      "event_id": "2026_16_NE_NYJ",
+      "date": "2026-12-27",
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "home_qb": "Geno Smith",
+      "away_qb": "Tommy DeVito",
+      "predicted_winner": "NE",
+      "predicted_prob": 0.607
+    },
+    {
+      "event_id": "2026_16_CAR_PIT",
+      "date": "2026-12-27",
       "home_team": "PIT",
-      "away_team": "BAL",
-      "home_qb": "Mason Rudolph",
-      "away_qb": "Jacoby Brissett",
+      "away_team": "CAR",
+      "home_qb": "Will Howard",
+      "away_qb": "Bryce Young",
       "predicted_winner": "PIT",
-      "predicted_prob": 0.617
-    },
-    {
-      "event_id": "2026_15_NO_TB",
-      "date": "2026-12-20",
-      "home_team": "TB",
-      "away_team": "NO",
-      "home_qb": "Baker Mayfield",
-      "away_qb": "Tyler Shough",
-      "predicted_winner": "TB",
-      "predicted_prob": 0.635
-    },
-    {
-      "event_id": "2026_15_IND_TEN",
-      "date": "2026-12-20",
-      "home_team": "TEN",
-      "away_team": "IND",
-      "home_qb": "Cam Ward",
-      "away_qb": "Anthony Richardson Sr.",
-      "predicted_winner": "IND",
-      "predicted_prob": 0.558
-    },
-    {
-      "event_id": "2026_15_ATL_WAS",
-      "date": "2026-12-20",
-      "home_team": "WAS",
-      "away_team": "ATL",
-      "home_qb": "Jayden Daniels",
-      "away_qb": "Andy Dalton",
-      "predicted_winner": "WAS",
       "predicted_prob": 0.601
     },
     {
-      "event_id": "2026_15_NYJ_ARI",
-      "date": "2026-12-20",
-      "home_team": "ARI",
-      "away_team": "NYJ",
-      "home_qb": "Carson Beck",
-      "away_qb": "Geno Smith",
-      "predicted_winner": "ARI",
-      "predicted_prob": 0.539
-    },
-    {
-      "event_id": "2026_15_DAL_LA",
-      "date": "2026-12-20",
-      "home_team": "LA",
-      "away_team": "DAL",
-      "home_qb": "Matthew Stafford",
-      "away_qb": "Dak Prescott",
-      "predicted_winner": "LA",
-      "predicted_prob": 0.657
-    },
-    {
-      "event_id": "2026_15_DEN_LV",
-      "date": "2026-12-20",
+      "event_id": "2026_16_TEN_LV",
+      "date": "2026-12-27",
       "home_team": "LV",
-      "away_team": "DEN",
+      "away_team": "TEN",
       "home_qb": "Fernando Mendoza",
-      "away_qb": "Bo Nix",
-      "predicted_winner": "DEN",
-      "predicted_prob": 0.669
+      "away_qb": "Cam Ward",
+      "predicted_winner": "LV",
+      "predicted_prob": 0.587
     },
     {
-      "event_id": "2026_15_DET_MIN",
-      "date": "2026-12-20",
-      "home_team": "MIN",
-      "away_team": "DET",
-      "home_qb": "Kirk Cousins",
-      "away_qb": "Jared Goff",
-      "predicted_winner": "MIN",
-      "predicted_prob": 0.544
-    },
-    {
-      "event_id": "2026_15_NE_KC",
-      "date": "2026-12-21",
+      "event_id": "2026_16_SF_KC",
+      "date": "2026-12-27",
       "home_team": "KC",
-      "away_team": "NE",
+      "away_team": "SF",
       "home_qb": "Patrick Mahomes",
-      "away_qb": "Tommy DeVito",
-      "predicted_winner": "KC",
-      "predicted_prob": 0.578
+      "away_qb": "Brock Purdy",
+      "predicted_winner": "SF",
+      "predicted_prob": 0.547
+    },
+    {
+      "event_id": "2026_16_JAX_DAL",
+      "date": "2026-12-27",
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "home_qb": "Dak Prescott",
+      "away_qb": "Trevor Lawrence",
+      "predicted_winner": "JAX",
+      "predicted_prob": 0.606
+    },
+    {
+      "event_id": "2026_16_NYG_DET",
+      "date": "2026-12-28",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "home_qb": "Jared Goff",
+      "away_qb": "J.J. McCarthy",
+      "predicted_winner": "DET",
+      "predicted_prob": 0.687
     }
   ]
 }

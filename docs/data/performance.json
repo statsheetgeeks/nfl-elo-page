@@ -1,37 +1,37 @@
 {
   "last_week": {
-    "wins": 11,
-    "losses": 4,
-    "accuracy": 0.733,
-    "n": 15
+    "wins": 8,
+    "losses": 8,
+    "accuracy": 0.5,
+    "n": 16
   },
   "season": {
-    "wins": 110,
-    "losses": 65,
-    "accuracy": 0.629,
-    "n": 175
+    "wins": 118,
+    "losses": 73,
+    "accuracy": 0.618,
+    "n": 191
   },
   "confidence_buckets": [
     {
       "label": "50-60%",
-      "wins": 55,
-      "losses": 52,
-      "accuracy": 0.514,
-      "n": 107
+      "wins": 59,
+      "losses": 57,
+      "accuracy": 0.509,
+      "n": 116
     },
     {
       "label": "60-70%",
-      "wins": 43,
-      "losses": 12,
-      "accuracy": 0.782,
-      "n": 55
+      "wins": 46,
+      "losses": 15,
+      "accuracy": 0.754,
+      "n": 61
     },
     {
       "label": "70-80%",
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
-      "accuracy": 0.923,
-      "n": 13
+      "accuracy": 0.929,
+      "n": 14
     },
     {
       "label": "80-100%",
